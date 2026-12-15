@@ -109,7 +109,7 @@ These experiences are not clinical assessments, diagnoses or measures of the qua
   <img src="https://raw.githubusercontent.com/duetly-me/.github/main/profile/assets/farm-banner.webp" width="100%" alt="A cozy farm with a farmhouse, orchard, fields and two farmers">
   <h3>Grow together. Build together. Discover together.</h3>
   <p>A cooperative 3D farming adventure for two — a shared world that you can develop together or independently.</p>
-  <a href="https://app.duetly.me/farm"><img src="https://img.shields.io/badge/VISIT%20DUETLY%20FARM-557B5C?style=for-the-badge" alt="Visit Duetly Farm"></a>
+  <p>Available exclusively inside Duetly. Sign in to the app and open Duetly Farm from the Games &amp; Activities section.</p>
 </div>
 
 ### Your farm, your adventure
